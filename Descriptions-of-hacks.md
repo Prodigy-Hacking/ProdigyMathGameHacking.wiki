@@ -6,3 +6,25 @@
 PIXI.game.prodigy.debugMisc.getCubes(99)
 PIXI.game.prodigy.create.conjureCubeButton()
 ```
+(Gives player 99 Conjure Cubes, any more crashes Prodigy. These save after reloading.)
+
+### InfiniteGear.js- (The actual code would take up a lot of space, sooo...) Gives player all hats, wands, boots, and robes. Saves after reloading, can be found at https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/InfiniteGear.js
+
+### `PIXI.game.prodigy.debugMisc.drDino()` - Gives player all fossils in Dyno Dig Oasis. saves after reloading.
+
+### `PIXI.game.prodigy.debugMisc.smallLoan()` - Gives player any amount of gold put in the parentheses. Saves after reloading.
+
+### `PIXI.game.prodigy.debugMisc.setLevel()` - Sets level of player to any amount put in the parentheses, unfortunately caps at 100, saves after reloading.
+
+### `PIXI.game.prodigy.debugMisc.getAllPets()` - Gives player all pets in the game. May crash your page, but the result will save after reloading, so no worries.
+
+### `PIXI.game.prodigy.debugMisc.tpTowerFloor()` - Teleports you to any dark tower floor of your choice. Any floor above 99 will always look like floor 100.
+
+### `PIXI.game.prodigy.debugMisc.getAllPotions()` - Gives you all potions, saves after reloading.
+
+```
+for (let PetLoopTest = 0; PetLoopTest < PIXI.game.prodigy.player.kennel.data.length; PetLoopTest++) { 
+     PIXI.game.prodigy.player.kennel.data[PetLoopTest].level=100
+    };
+```
+Levels all your pets to level 100.
