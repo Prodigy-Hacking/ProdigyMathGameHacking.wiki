@@ -129,4 +129,8 @@ __
 
 __
 
+### `PIXI.game.prodigy.player.data.win=` - Sets your win data.
+
+__
+
 # Adding others soon!
