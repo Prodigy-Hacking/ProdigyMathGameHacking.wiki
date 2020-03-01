@@ -44,4 +44,6 @@ for (i in x) {
 ```
 (Gives player all relics.)
 
+### Hoarder.js- Again, too large to display, but gives the player all items, and sets their quantity to 9 million. Located at https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/Hoarder.js
+
 # Adding others soon!
