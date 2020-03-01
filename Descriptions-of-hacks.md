@@ -28,3 +28,5 @@ for (let PetLoopTest = 0; PetLoopTest < PIXI.game.prodigy.player.kennel.data.len
     };
 ```
 Levels all your pets to level 100.
+
+# Adding others soon!
