@@ -29,4 +29,19 @@ for (let PetLoopTest = 0; PetLoopTest < PIXI.game.prodigy.player.kennel.data.len
 ```
 Levels all your pets to level 100.
 
+### `PIXI.game.prodigy.debugMisc.unlockColiseumOpponent(19)` - Unlocks any opponent in the Coliseum, defaulted to Crios.
+
+### `PIXI.game.prodigy.player.heal()` - Heals player by the number in the parentheses.
+
+### `PIXI.game.prodigy.debugMisc.setBattleEnergy(10)` - Fills your battle energy to the maximum.
+
+```
+PIXI.game.prodigy.player.backpack.data.spellRelic=[]
+x = PIXI.game.state.states.Boot._gameData.spellRelic
+for (i in x) {
+    PIXI.game.prodigy.player.backpack.data.spellRelic[i] = {"ID": x[i].ID, "N": 1}
+}
+```
+(Gives player all relics.)
+
 # Adding others soon!
