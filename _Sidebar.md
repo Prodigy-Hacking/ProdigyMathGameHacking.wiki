@@ -1,0 +1,1 @@
+Look at the Announcements page to catch up with the repository and new additions, located at https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/README.md#announcements
