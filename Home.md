@@ -1,18 +1,4 @@
-Welcome to the ProdigyMathGameHacking wiki!
+# Welcome to the ProdigyMathGameHacking Wiki!
+### We have created these Prodigy hacks to alert Prodigy - and normal users - of the security problems in Prodigy. The goal is not to teach you to cheat, or harrass users, but to try to help this soon gets patched!
 
-## To Research
-* `PIXI.game.prodigy.network.open.alert("Hello World!")`
-Makes a textbox. Not sure what we can use it for.
-
-* `PIXI.game.state.states.Boot._gameData.prefab`
-stores a list of all the prefabs that are available.
-Maybe we can make our own UI, or modify existing UI....`
-
-* `PIXI.game.prodigy.network.api.socketInterface`
-Seems VERY interesting, look into this.
-
-* `PIXI.game.prodigy.network.adminLogin`
-Admin login, investigate with great interest.
-
-* `QI`
-Holds QuestionInterface, maybe we can use it to bypass questions???
+If you want to help us out, try researching [these codes](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Possible-Research). If you have a new cheat code (hack, cosmetic, etc) that you [discovered](https://github.com/PatheticMustan/ProdigyMathGameHacking/issues/25), you can inform us of it [here](https://github.com/PatheticMustan/ProdigyMathGameHacking/issues/).
