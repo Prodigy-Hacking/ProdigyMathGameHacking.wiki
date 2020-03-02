@@ -23,6 +23,8 @@ If you were trying to access the player class, you would access `PIXI.game.prodi
 
 `PIXI.game.prodigy.debugMisc.getAllPotions()` Gives every potion
 
+`PIXI.game.prodigy.debugMisc.setGameSpeed(10)` Sets game speed
+
 
 `PIXI.game.prodigy.debugMisc.getCubes(99); PIXI.game.prodigy.create.conjureCubeButton();` Give 99 conjure cubes
 
