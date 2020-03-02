@@ -11,6 +11,7 @@ Seems VERY interesting, look into this.
 
 * `PIXI.game.prodigy.network.adminLogin`
 Admin login, investigate with great interest.
+    UPDATE FROM DaChickenKing: It's a feature that allows districts more access to education features or something. I don't believe it's very helpful.
 
 * `QI`
 Holds QuestionInterface, maybe we can use it to bypass questions???
