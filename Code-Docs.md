@@ -1,4 +1,4 @@
-**This article is a stub. Please add more info to help expand it**
+**This article is a stub. Please [add more info](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Code-Docs/_edit) to help expand it**
 
 This is documentation for what each code does
 
