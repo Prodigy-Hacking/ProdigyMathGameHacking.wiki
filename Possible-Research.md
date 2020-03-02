@@ -14,3 +14,6 @@ Admin login, investigate with great interest. **UDPATE**: It's a feature that al
 
 * `QI`
 Holds QuestionInterface, maybe we can use it to bypass questions???
+
+* `PIXI.game.prodigy.player.house`
+Known to have house data, but not all functions have been explored.
