@@ -13,7 +13,7 @@ This hack unlocks all of the locked zones when your playing from school.
 This hack allows you to teleport to a dark tower floor of your choice.
 
 ## [Teleport](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/Teleport.js)
-This hack allows you to teleport your player after you hold down a key anywhere on the screen. 
+This hack allows you to teleport your player after you hold down a key to anywhere on the screen. 
 
 
 # Items
