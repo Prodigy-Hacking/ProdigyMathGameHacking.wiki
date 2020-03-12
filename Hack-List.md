@@ -3,3 +3,6 @@ This hack temporarily gives you Membership. You can access Member restricted pla
 
 ## [GreedIsGood](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/GreedIsGood.js)
 This hack gives you 1M coins and saves after reloading.
+
+## [Everything](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/Items/Everything.js)
+This hack gives you all hats, outfits, boots, weapons, relics, fossils, currency, buddies, and items!
