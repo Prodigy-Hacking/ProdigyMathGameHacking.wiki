@@ -1,7 +1,7 @@
 ### Important Wiki Pages
 [Home](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki)
 
-[Possible Research (feel free to research it yourself!)](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Possible-Research)
+[Possible Research](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Possible-Research)
 
 [Hack List](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Hack-List)
 
