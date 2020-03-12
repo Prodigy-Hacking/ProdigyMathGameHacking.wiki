@@ -6,6 +6,16 @@ This hack temporarily gives you Membership. You can access Member restricted pla
 ## [Upgrade Heart Bonus](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/UpgradeHeartBonus.js) 
 This hack sets your current gear and wand bonuses to infinity.
 
+## [Unlock All Zones](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/UnlockAllZones.js)
+This hack unlocks all of the locked zones when your playing from school.
+
+## [Tp to Dark Tower Floor](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/TpToDarkTowerFloor.js)
+This hack allows you to teleport to a dark tower floor of your choice.
+
+## [Teleport](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/Teleport.js)
+This hack allows you to teleport your player after you hold down a key anywhere on the screen. 
+
+
 # Items
 
 ## [Everything](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/Items/Everything.js)
