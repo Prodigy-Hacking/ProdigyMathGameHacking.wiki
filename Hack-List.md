@@ -6,3 +6,6 @@ This hack gives you 1M coins and saves after reloading.
 
 ## [Everything](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/Items/Everything.js)
 This hack gives you all hats, outfits, boots, weapons, relics, fossils, currency, buddies, and items!
+
+## [ConjureCubes](https://github.com/PatheticMustan/ProdigyMathGameHacking/blob/master/hacks/ConjureCubes.js)
+This hack gives the player 99 conjure cubes and adds creates a second conjure cube button!
