@@ -17,3 +17,6 @@ Holds QuestionInterface, maybe we can use it to bypass questions???
 
 * `PIXI.game.prodigy.player.house`
 Known to have house data, but not all functions have been explored.
+
+* `PIXI.game.prodigy.network`
+Has network data leading to the server, most things lead to here to affect the server and your data.
