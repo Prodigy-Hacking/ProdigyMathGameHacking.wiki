@@ -1,6 +1,16 @@
 # Instructions for the Redirect Hack
 
-1. Install the [redirector extension](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd?hl=en).
+- 1. Install the [redirector extension](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd?hl=en).
 ![https://i.imgur.com/queHHYo.png](https://i.imgur.com/queHHYo.png)
 
-2. <a download id="raw-url" href="https://raw.githubusercontent.com/PatheticMustan/ProdigyMathGameHacking/master/redirect/Redirector.json">Download FILE</a>
+- 2. Download the redirector config.
+  - Open [this link](https://raw.githubusercontent.com/PatheticMustan/ProdigyMathGameHacking/master/redirect/Redirector.json).
+  - Press `ctrl`+`s` at the URL and save the `json` file.
+
+- 3. Import the config.
+![https://i.imgur.com/2xZ18Ce.png](https://i.imgur.com/2xZ18Ce.png)
+  - Select the downloaded file.
+
+After that, you're done! The console will automatically be unblocked, so you don't have to run the console unblock bookmarklet. **Don't run the console unblock bookmarklet.**
+
+A new global variable `hack` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the modules section of the wiki.
