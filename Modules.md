@@ -70,21 +70,8 @@ This is literally lodash.
 [[module]].eq(1, 1); // true
 [[module]].zip([1, 3], [2, 4]); // [[1, 2], [3, 4]]
 ```
-## 7️⃣ __**Game Constant Module**__
-This module contains the game constants, and many functions for changing the game constants.
 
-`a` is identical to `b`.
-
-**Export:** `a`, `b`
-
-**Uses:**
-```js
-[[module]].a.constants; // Game constant object
-[[module]].a.setGameConstant("GameConstants.Debug.EDUCATION_ENABLED", false);
-[[module]].a.setKillGore(true); // Changes the game constant "GameConstants.Build.KILL_GORE".
-[[module]].a.EARLY_ZONE_LOCK_REQUIREMENT_ID; // 11
-```
-## 8️⃣ __**Phaser Easing Module**__
+## 7️⃣ __**Phaser Easing Module**__
 This module contains easing functions for phaser.
 
 **Export:** `a`
@@ -96,7 +83,7 @@ This module contains easing functions for phaser.
 [[module]].a.Bounce.Out(10); // 2108.2798
 [[module]].a.Elastic.InOut(-10); // -3.0385816786431356e-64
 ```
-## 9️⃣ **__Game Data Module__**
+## 8️⃣ **__Game Data Module__**
 This module contains the game data, and many functions that use the game data.
 
 **Export:** `a`
@@ -107,7 +94,7 @@ This module contains the game data, and many functions that use the game data.
 [[module]].a.getItem("outfit", 10); // returns the outfit with id 10
 [[module]].a.drops; // array of item drops
 ```
-## 1️⃣0️⃣ **__Unknown Module__**
+## 9️⃣ **__Unknown Module__**
 We aren't sure what this module does yet.
 
 **Export:** `A-C`, `a-z`
