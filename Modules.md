@@ -1,4 +1,5 @@
-# List of `temp1.object.n.c` modules.
+# List of game modules.
+Access them at `hack.modules[IDHERE]`
 
 ## 0️⃣ __**Instance Module**__
 This module contains the game instance and the prodigy instance.
