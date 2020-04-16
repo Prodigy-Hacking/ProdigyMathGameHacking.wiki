@@ -11,7 +11,7 @@ This module contains the game instance and the prodigy instance.
 [[module]].a.instance.prodigy;
 [[module]].a.instance.game;
 ```
-## 1️⃣ __**Unknown Module**__
+## 1️⃣ __**Polyfill Module**__
 This module contains internal typescript polyfills and methods.
 
 **Export:** Module class.
