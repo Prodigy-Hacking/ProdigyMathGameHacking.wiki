@@ -4,7 +4,7 @@
 ![https://i.imgur.com/queHHYo.png](https://i.imgur.com/queHHYo.png)
 
 - 2. Download the redirector config.
-  - Open [this link](https://raw.githubusercontent.com/PatheticMustan/ProdigyMathGameHacking/master/redirect/Redirector.json).
+  - Open [this link](https://raw.githubusercontent.com/Prodigy-Hacking/ProdigyMathGameHacking/master/redirect/Redirector.json).
   - Press `ctrl`+`s` at the URL and save the `json` file.
 
 - 3. Import the config.
@@ -13,6 +13,6 @@
 
 After that, you're done! The console will automatically be unblocked, so you don't have to run the console unblock bookmarklet. **Don't run the console unblock bookmarklet.**
 
-A new global variable `hack` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the [modules section](https://github.com/PatheticMustan/ProdigyMathGameHacking/wiki/Modules) of the wiki.
+A new global variable `hack` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the [modules section](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Modules) of the wiki.
 
 - made by @TNThacker2015
