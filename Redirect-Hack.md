@@ -4,7 +4,7 @@
 ![https://i.imgur.com/queHHYo.png](https://i.imgur.com/queHHYo.png)
 
 - 2. Download the redirector config.
-  - Open [this link](https://prodigy-cheat-dashboard.herokuapp.com/download) ([Alt](https://raw.githubusercontent.com/Prodigy-Hacking/ProdigyMathGameHacking/master/redirect/Redirector.json)) to download the config file.
+  - Open [this link](https://prodigyhacking.ml/download) ([Alt](https://raw.githubusercontent.com/Prodigy-Hacking/ProdigyMathGameHacking/master/redirect/Redirector.json)) to download the config file.
 
 - 3. Import the config.
 ![https://i.imgur.com/2xZ18Ce.png](https://i.imgur.com/2xZ18Ce.png)
