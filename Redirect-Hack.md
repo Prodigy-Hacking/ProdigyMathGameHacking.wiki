@@ -10,6 +10,8 @@
 ![https://i.imgur.com/2xZ18Ce.png](https://i.imgur.com/2xZ18Ce.png)
   - Select the downloaded file.
 
+- 4. Install the [ignore x-frame extension](https://chrome.google.com/webstore/detail/ignore-x-frame-headers/gleekbfjekiniecknbkamfmkohkpodhe/)
+
 After that, you're done! The console will automatically be unblocked, so you don't have to run the console unblock bookmarklet. **Don't run the console unblock bookmarklet.**
 
 A new global variable `hack` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the [modules section](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Modules) of the wiki.
