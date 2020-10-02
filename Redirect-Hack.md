@@ -14,6 +14,6 @@
 
 After that, you're done! The console will automatically be unblocked, so you don't have to run the console unblock bookmarklet. **Don't run the console unblock bookmarklet.**
 
-A new global variable `hack` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the [modules section](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Modules) of the wiki.
+We hid our things in Lodash! The global variable `_` will have the properties `instance`, `instance.game`, `instance.prodigy`, `constants`, and `modules`. The modules can be found at the [modules section](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Modules) of the wiki.
 
 - made by @TNThacker2015
