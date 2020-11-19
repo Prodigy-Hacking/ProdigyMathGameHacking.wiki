@@ -1,5 +1,8 @@
 # Instructions for the Redirect Hack
 
+## Notice
+Redirector has been patched, the only method remaining is [the extension](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Installation).
+
 - 1. Install the [redirector extension](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd?hl=en).
 ![https://i.imgur.com/queHHYo.png](https://i.imgur.com/queHHYo.png)
 
