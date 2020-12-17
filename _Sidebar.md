@@ -3,3 +3,5 @@
 
 [How to install the hacks](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/How-to-install-hacks)
 
+[Errors](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Common-Errors)
+
