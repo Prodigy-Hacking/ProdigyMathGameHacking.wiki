@@ -27,4 +27,4 @@ Drag the ZIP file into chrome://extensions, remember to enable dev mode!
 <h2>Step 4:</h2>
 Profit.
 
-<i>Note: cheat menu is a dropdown arrow in the top right corner. It may take 10-15 seconds to appear.</i>
+<i>Note: cheat menu is a dropdown arrow in the top left corner. It may take 10-15 seconds to appear.</i>
