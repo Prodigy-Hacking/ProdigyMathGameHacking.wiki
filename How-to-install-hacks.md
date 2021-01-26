@@ -11,7 +11,7 @@ Go to chrome://extensions and enable developer mode.
 Install the ZIP file below.
 <br>
 
-[src_1.zip](https://cdn.discordapp.com/attachments/720745865656008775/779352951482744842/src_1.zip)
+[phex.zip](https://github.com/Prodigy-Hacking/PHEx/raw/master/build/extension.zip)
 
 <hr>
 
