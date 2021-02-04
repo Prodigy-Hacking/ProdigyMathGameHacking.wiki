@@ -27,6 +27,6 @@ Press the button before trying to enter battle, not after.
 Loading bar freezes when attempting to log in.
 
 **Solution**
-We haven't come to a solution yet, screenshots of errors would be appreciated.
+This is caused by either A. the extension being incorrectly installed. Please reinstall the extension, B. https://prodigyhacking.ml is blocked. Please check if you can visit it, or C. Hacks are temporarily down. If this is the case, we will let everyone know, please wait while we get them back up.
 
 ![img](https://media.discordapp.net/attachments/686295968580108375/789130672437723146/unknown.png)
