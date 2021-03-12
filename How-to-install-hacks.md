@@ -1,4 +1,12 @@
 <p align="center">
+1.) Install the [Prodigy Hacking Extension](https://chrome.google.com/webstore/detail/prodigyhacking/gjabpajagbgoifbkflgojeojmnlmioea) (also known as PHEx) from the Chrome Web Store.
+2.) Visit https://prodigygame.com
+3.) <b>Make a second account</b> and log in. DO NOT USE HACKS ON YOUR PRIMARY ACCOUNT. Hacks can damage your account if used improperly or excessively, and most hacks can't be undone.
+4.) A dropdown arrow will appear after 15-20 seconds.
+
+For a visual tutorial, see [How to hack Prodigy Math Game in 30 seconds with the Chrome Web Store](https://youtu.be/w6rFADL9-qg).
+
+<!--
 <h2>Step 1:</h2>
 Go to chrome://extensions and enable developer mode.
 <br>
@@ -26,5 +34,6 @@ Drag the ZIP file into chrome://extensions, remember to enable dev mode!
 <hr>
 <h2>Step 4:</h2>
 Profit.
-
+-->
 <i>Note: cheat menu is a dropdown arrow in the top left corner. It may take 10-15 seconds to appear.</i>
+</p>
