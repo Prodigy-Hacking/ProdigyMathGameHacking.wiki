@@ -1,4 +1,4 @@
-# PLEASE READ BEFORE INSTALLING: https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/discussions/16
+# [PLEASE READ BEFORE INSTALLING](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/discussions/16)
 
 1.) Install the [Prodigy Hacking Extension](https://chrome.google.com/webstore/detail/prodigyhacking/gjabpajagbgoifbkflgojeojmnlmioea) (also known as PHEx) from the Chrome Web Store.
 <br/>
