@@ -8,9 +8,6 @@
 <br/>
 4.) A dropdown arrow will appear after 15-20 seconds.
 <br/>
-<br/>
-For a visual tutorial, see [How to hack Prodigy Math Game in 30 seconds with the Chrome Web Store](https://youtu.be/w6rFADL9-qg).
-
 <!--
 <h2>Step 1:</h2>
 Go to chrome://extensions and enable developer mode.
