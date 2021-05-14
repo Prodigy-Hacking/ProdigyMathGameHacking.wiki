@@ -1,0 +1,1 @@
+If your game is endlessly loading, our hacks are most likely down and we are working on fixing them.
