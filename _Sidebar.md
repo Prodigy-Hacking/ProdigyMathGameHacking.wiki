@@ -5,3 +5,8 @@
 
 [Errors](https://github.com/Prodigy-Hacking/ProdigyMathGameHacking/wiki/Common-Errors)
 
+### Common Errors
+N/A
+
+### Scripts
+N/A
